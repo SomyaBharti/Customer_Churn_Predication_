@@ -1,6 +1,6 @@
 # Customer Churn Prediction 📊
 
-## 📌 Project Overview
+## 📌 Project Overview.
 
 Customer Churn Prediction is a Machine Learning project that predicts whether a customer is likely to leave a service or continue using it. Customer churn prediction helps businesses identify customers at risk and take proactive steps to improve customer retention.
 
